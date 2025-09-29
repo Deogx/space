@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Adamina&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+.layout {
+  @apply max-w-[1240px] mx-auto px-4 py-4;
+}
+
+body {
+  background-color: black;
+  width: auto;
+}
+
+.beyond {
+  font-family: "Adamina", serif;
+}
+* {
+  font-family: "Manrope", sans-serif;
+}
+::-webkit-scrollbar{
+    display: none;
+}
